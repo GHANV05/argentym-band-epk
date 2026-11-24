@@ -34,7 +34,7 @@ function ProductionPage() {
         eyebrow="Production / technical rider"
         title="Advance sheet"
         intro="Everything your production team needs before load-in. Questions go straight to our production manager — contacts at the bottom."
-        image={img('promo-live.png', 1800)}
+        image={img("bandphotos/tony_stage.JPEG", 1800)}
       />
 
       {/* Summary + jump nav */}

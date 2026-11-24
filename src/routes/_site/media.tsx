@@ -17,7 +17,7 @@ function MediaPage() {
         eyebrow="Music, videos & media"
         title="Turn it up"
         intro="Releases, audio samples, live footage, and press-approved photography. Everything here is cleared for promotional use."
-        image={img('promo-live.png', 1800)}
+        image={img("bandphotos/xio_stage.JPEG", 1800)}
       />
 
       {/* Music */}

@@ -9,7 +9,7 @@ export function BookingCta() {
   return (
     <section className="violet grain duotone relative isolate overflow-hidden border-t-4 border-primary">
       <img
-        src={img("live-crowd.png", 1800)}
+        src={img("bandphotos/praise_the_strings.JPEG", 1800)}
         alt=""
         aria-hidden
         loading="lazy"

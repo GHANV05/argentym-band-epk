@@ -56,7 +56,7 @@ function downloadBios() {
   a.click()
   URL.revokeObjectURL(url)
 }
-
+//TODO: Update Band Photo Cards --> epk.ts --> photos section...
 function DownloadsPage() {
   return (
     <>
@@ -64,7 +64,7 @@ function DownloadsPage() {
         eyebrow="Downloadable documents"
         title="Press assets"
         intro="Print-ready documents and full-resolution photography, cleared for promotional use with credit."
-        image={img('promo-band.png', 1800)}
+        image={img("bandphotos/argentym_pirates.JPEG", 1800)}
       />
 
       <section className="py-24">

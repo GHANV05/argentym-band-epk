@@ -18,7 +18,7 @@ function ShowsPage() {
         eyebrow="Shows & bookings"
         title="Live dates"
         intro="Upcoming shows, the rooms Argentym has played, and a direct line to book the band."
-        image={img('live-crowd.png', 1800)}
+        image={img("bandphotos/guitar_slam.JPEG", 1800)}
       />
 
       {/* Upcoming */}

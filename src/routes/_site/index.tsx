@@ -56,10 +56,10 @@ function Home() {
       {/* Hero */}
       <section className="violet grain duotone relative isolate flex min-h-[calc(100svh-4rem)] items-end overflow-hidden">
         <img
-          src={img("hero.png", 2000)}
-          srcSet={`${img("hero.png", 900)} 900w, ${img("hero.png", 1400)} 1400w, ${img("hero.png", 2000)} 2000w`}
+          src={img("bandphotos/Argentym_Fox_Theatre.png", 2000)}
+          srcSet={`${img("bandphotos/Argentym_Fox_Theatre.png", 900)} 900w, ${img("bandphotos/Argentym_Fox_Theatre.png", 1400)} 1400w, ${img("bandphotos/Argentym_Fox_Theatre.png", 2000)} 2000w`}
           sizes="100vw"
-          alt="Argentym, a four-piece rock band, in a smoke-filled warehouse"
+          alt="Argentym performing at the Fox Theatre"
           className="absolute inset-0 -z-20 size-full object-cover object-[70%_center]"
           fetchPriority="high"
         />
@@ -144,7 +144,7 @@ function Home() {
       <section className="py-24">
         <Container className="grid gap-14 lg:grid-cols-[1.1fr_1fr] lg:items-center">
           <div>
-            <SectionHeading eyebrow="The band" title="Old ghosts. New noise." />
+            <SectionHeading eyebrow="The band" title="Band Profile." />
             <p className="text-xl leading-relaxed text-foreground/85">
               {band.shortBio}
             </p>
@@ -167,7 +167,7 @@ function Home() {
           </div>
           <div className="relative">
             <img
-              src={img("promo-band.png", 900)}
+              src={img("bandphotos/Argentym_full_group_1.png", 900)}
               alt="Argentym members posed against a graffiti wall at night"
               loading="lazy"
               className="tape punk-shadow-purple w-full rotate-1 object-cover"

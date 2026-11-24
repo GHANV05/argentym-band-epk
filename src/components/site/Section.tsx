@@ -100,7 +100,7 @@ export function Marquee({
   return (
     <div
       className={cn(
-        "overflow-hidden border-y-4 border-foreground bg-primary py-3 text-primary-foreground",
+        "overflow-hidden border-y-4 border-accent bg-foreground py-3 text-background",
         className,
       )}
     >

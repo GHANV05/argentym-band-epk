@@ -15,9 +15,9 @@ function About() {
     <>
       <PageHeader
         eyebrow="About the band"
-        title="Forged in a foundry town"
-        intro={band.shortBio}
-        image={img('promo-alley.png', 1800)}
+        title="Rocking in Boulder"
+        //intro={band.shortBio}
+        image={img("bandphotos/Argentym_Fox_Theatre.png", 1800)}
       />
 
       {/* Bios */}
@@ -34,7 +34,7 @@ function About() {
                 ['Formed', String(band.formed)],
                 ['Based in', band.hometown],
                 ['Members', String(members.length)],
-                ['For fans of', band.style.soundsLike.slice(0, 2).join(', ')],
+                ['For fans of', band.style.soundsLike.slice(0, 3).join(', ')],
               ].map(([k, v]) => (
                 <div key={k} className="bg-background p-4">
                   <dt className="eyebrow">{k}</dt>
@@ -92,7 +92,17 @@ function About() {
             {members.map((m) => (
               <article key={m.name} className="group flex flex-col border border-border bg-card">
                 <div className="violet grain relative grid aspect-[4/3] place-items-center overflow-hidden bg-secondary">
-                  <span className="wordmark text-8xl opacity-80 transition group-hover:scale-110">{m.initials}</span>
+                  {m.photo && (
+                    <>
+                      <img
+                        src={img(m.photo, 800)}
+                        alt=""
+                        className="absolute inset-0 size-full object-cover opacity-50 transition group-hover:scale-105"
+                      />
+                      <span className="absolute inset-0 bg-background/20" aria-hidden />
+                    </>
+                  )}
+                  <span className="wordmark relative z-10 text-8xl opacity-80 transition group-hover:scale-110">{m.initials}</span>
                   <span className="chrome absolute inset-x-0 bottom-0 h-1.5" />
                 </div>
                 <div className="flex flex-1 flex-col p-5">

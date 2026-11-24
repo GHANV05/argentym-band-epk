@@ -20,10 +20,14 @@ export function SiteHeader() {
       <div className="mx-auto flex h-16 max-w-content items-center justify-between gap-6 px-5">
         <Link
           to="/"
-          className="wordmark text-3xl"
+          className="flex items-center"
           aria-label={`${band.name} home`}
         >
-          {band.name}
+          <img
+            src="/img/logos/graffiti_logo_silvertrim.png"
+            alt=""
+            className="h-12 w-auto max-w-36 object-contain"
+          />
         </Link>
 
         <nav className="hidden items-center gap-1 lg:flex" aria-label="Main">
@@ -63,7 +67,13 @@ export function SiteHeader() {
               side="right"
               className="ink w-72 border-l-4 border-primary bg-background p-6"
             >
-              <SheetTitle className="wordmark text-4xl">{band.name}</SheetTitle>
+              <SheetTitle>
+                <img
+                  src="/img/logos/graffiti_logo.png"
+                  alt={band.name}
+                  className="h-12 w-auto max-w-36 object-contain"
+                />
+              </SheetTitle>
               <nav className="mt-8 flex flex-col gap-1" aria-label="Mobile">
                 {navItems.map((item) => (
                   <Link

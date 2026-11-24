@@ -16,13 +16,13 @@ export const band = {
   genreTags: [ 'Punk Rock', 'Hard Rock', 'Post-Grunge','Garage Rock', 'Classic Rock', 'Indie Rock', 'Pop Punk'],
   hometown: 'Boulder, Colorado', 
   formed: 2025,
-  tagline: 'Tarnished silver. Blown-out amps. Songs for the hour after last call.',
+  tagline: 'Sterling silver. Energetic Performance.',
   bookingEmail: 'argentym.band@gmail.com', 
   pressEmail: 'argentym.band@gmail.com',
   shortBio:
-    'Argentym is a five-piece band from Boulder that welds the brooding weight of 70s dark classic rock to the snarl and speed of 90s–2000s punk. Big riffs, bigger choruses, and a live show that leaves the room shaking.',
+    'Argentym is a five-piece band from Boulder that commits to the snarl and speed of 90s–2000s punk. Big riffs, bigger choruses, and a sound that leaves the room shaking.',
   longBio: [
-    'Argentym takes its name from argentum — Latin for silver — and the band sounds like the metal looks after years in a smoke-filled bar: dark, scratched, and still catching the light. Formed in 2019 in a Cleveland rehearsal space beneath a shuttered foundry, the group set out to close the distance between the records they grew up stealing from older siblings and the punk shows that taught them how to play.',
+    'Argentym takes its name from argentum — Latin for silver. — and the band sounds like the metal looks after years in a smoke-filled bar: dark, scratched, and still catching the light. Formed in 2019 in a Cleveland rehearsal space beneath a shuttered foundry, the group set out to close the distance between the records they grew up stealing from older siblings and the punk shows that taught them how to play.',
     'The result is a sound that moves from slow-burning, minor-key dirges to two-minute sprints without losing its menace. Mara Voss’s fuzz-drenched leads trade blows with Cole Ransom’s gravel-and-honey vocals, while Rook Navarro and Dex Okafor drive a rhythm section that swings as hard as it hits.',
     'Their 2024 EP Crown of Ash was recorded live to tape in four days and earned regional radio play, a string of sold-out hometown headline dates, and support slots for touring national acts across the Midwest. In 2025 the band released the single “Static Saints” and spent the summer on the festival circuit, building a reputation as one of the most reliable live draws in the region.',
     'Argentym is currently writing their first full-length record and booking 2026–2027 club, theater, and festival dates.',
@@ -58,6 +58,7 @@ export type Member = {
   gear: string
   bio: string
   initials: string
+  photo?: string
 }
 
 export const members: Member[] = [
@@ -67,6 +68,7 @@ export const members: Member[] = [
     gear: 'Gibson SG Standard · Orange Rockerverb 50',
     bio: 'A former hardcore frontman with a baritone built for ballads. Writes most of the lyrics on the back of setlists.',
     initials: 'XS',
+    photo: 'memberphotos/xio_1.jpg',
   },
   {
     name: 'Antontio "Tony" Bravo',
@@ -74,6 +76,7 @@ export const members: Member[] = [
     gear: 'Fender Stratocaster · Marshall JCM800 · Big Muff Pi',
     bio: 'Self-taught on her uncle’s Strat and a stack of 70s vinyl. Responsible for the riffs, the fuzz, and the feedback.',
     initials: 'AB',
+    photo: 'memberphotos/fox_tony.JPEG',
   },
   {
     name: 'Gavin "Gavo" Hanville',
@@ -81,6 +84,7 @@ export const members: Member[] = [
     gear: 'Fender Precision Bass · Ampeg SVT-CL · 8×10 cab',
     bio: 'Plays with a pick, plays loud, and holds every song together. The band’s unofficial tour manager.',
     initials: 'GH',
+    photo: 'memberphotos/pirate_gavin.jpg',
   },
   {
     name: 'Riley "Sponge" Berkowitz',
@@ -88,6 +92,7 @@ export const members: Member[] = [
     gear: 'Ludwig Classic Maple · Zildjian A Custom',
     bio: 'Jazz-trained, punk-raised. Can play a shuffle at 200 BPM and frequently does.',
     initials: 'RB',
+    photo: 'memberphotos/riley.JPEG',
   },
   {
     name: 'Caitlin',
@@ -95,6 +100,7 @@ export const members: Member[] = [
     gear: 'Ludwig Classic Maple · Zildjian A Custom',
     bio: 'Jazz-trained, punk-raised. Can play a shuffle at 200 BPM and frequently does.',
     initials: 'CO',
+    photo: 'memberphotos/cailtin.jpg',
   },
 ]
 
@@ -184,38 +190,38 @@ export type Photo = {
 
 export const photos: Photo[] = [
   {
-    file: 'hero.png',
-    caption: 'Argentym — 2025 press photo (warehouse)',
+    file: 'logos/graffiti_logo.png',
+    caption: 'Argentym — 2026 New Logo',
     credit: 'Photo: Argentym',
     orientation: 'landscape',
   },
   {
-    file: 'promo-band.png',
-    caption: 'Argentym — 2025 press photo (alley wall)',
+    file: 'bandphotos/argentym_pirates.JPEG',
+    caption: 'Argentym — 2026 Boulder House Show- Alpine Club',
     credit: 'Photo: Argentym',
     orientation: 'portrait',
   },
   {
-    file: 'promo-live.png',
-    caption: 'Live at Beachland Ballroom',
+    file: 'bandphotos/praise_the_strings.JPEG',
+    caption: 'Live at Somebody’s House',
     credit: 'Photo: Argentym',
     orientation: 'landscape',
   },
   {
-    file: 'promo-alley.png',
-    caption: 'Ms. Argent campaign',
+    file: 'bandphotos/Argentym_Fox_Theatre.png',
+    caption: 'Fox Theater',
     credit: 'Photo: Argentym',
     orientation: 'landscape',
   },
   {
-    file: 'live-crowd.png',
-    caption: 'Rust Belt Riot Festival 2025',
+    file: 'bandphotos/riley_tony.JPEG',
+    caption: 'Your mother\'s backyard',
     credit: 'Photo: Argentym',
     orientation: 'landscape',
   },
   {
-    file: 'cover-ep.png',
-    caption: 'Ms. Argent — EP artwork',
+    file: 'bandphotos/xio_stage.JPEG',
+    caption: 'At the Whitehouse',
     credit: 'Artwork: Argentym',
     orientation: 'square',
   },
@@ -239,9 +245,9 @@ export type Show = {
 }
 
 export const upcomingShows: Show[] = [
-  { date: '2026-11-21', city: 'Cleveland, OH', venue: 'Grog Shop', status: 'sold-out', note: 'Hometown headline' },
-  { date: '2026-12-05', city: 'Detroit, MI', venue: 'El Club', status: 'tickets', ticketUrl: '#' },
-  { date: '2026-12-06', city: 'Chicago, IL', venue: 'Cobra Lounge', status: 'tickets', ticketUrl: '#' },
+  { date: '2026-11-21', city: 'Pirate Bay', venue: 'Grog Shop', status: 'sold-out', note: 'The Blackbeard Bar' },
+  { date: '2026-12-05', city: 'Mars', venue: 'Alien Abduction', status: 'tickets', ticketUrl: '#' },
+  { date: '2027-02-11', city: 'Boulder, CO', venue: 'Fox Theater', status: 'tickets', ticketUrl: '#' },
   { date: '2026-12-31', city: 'Pittsburgh, PA', venue: 'Mr. Smalls Theatre', status: 'tickets', ticketUrl: '#', note: 'New Year’s Eve' },
   { date: '2027-02-14', city: 'Columbus, OH', venue: 'Ace of Cups', status: 'announce-soon' },
   { date: '2027-05-22', city: 'Milwaukee, WI', venue: 'Summer Riot Fest', status: 'festival' },
@@ -269,7 +275,7 @@ export const testimonials = [
     quote:
       'The rare local band that plays like a headliner. Sabbath’s gloom with the Bouncing Souls’ heart.',
     name: 'Music Editor',
-    org: 'Rust Belt Weekly',
+    org: 'Your mom!',
   },
   {
     quote:
@@ -280,8 +286,8 @@ export const testimonials = [
 ]
 
 export const pressQuotes = [
-  { quote: 'Sabbath’s gloom with a punk rock pulse.', source: 'Rust Belt Weekly' },
-  { quote: 'The loudest thing to come out of Cleveland in years.', source: 'Scene Magazine' },
+  { quote: 'Serious talent.', source: 'Your mother!' },
+  { quote: 'One of the bands of all time.', source: 'Your buddy\'s buddy' },
 ]
 
 /* ----------------------------- Production / rider ----------------------------- */

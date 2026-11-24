@@ -1,6 +1,6 @@
 # Argentym — Electronic Press Kit
 
-The official EPK for **Argentym**, a Cleveland four-piece playing dark classic rock with a 90s–2000s punk heart. The site gives promoters, venues, and press everything they need in one place: who the band is, what they sound like, where they're playing, how to book them, and exactly what they need on stage.
+The official EPK for **Argentym**, a Boulder five-piece playing 90s–2000s punk pop punk and classic rock with  heart. The site gives promoters, venues, and press everything they need in one place: who the band is, what they sound like, where they're playing, how to book them, and exactly what they need on stage.
 
 ## Pages
 
